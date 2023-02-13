@@ -10,7 +10,7 @@ CONTINUE AS “GUEST” IF THEY DON’T SIGN UP OR LOG IN
 LOG IN IF NOT LOGGED IN
 LOG OUT IF LOGGED IN AS ANY USER OTHER THAN GUEST.
 
-##On the /game page,
+## On the /game page,
 
 	The user should be able to: 
 
@@ -19,7 +19,7 @@ PRESS A BUTTON TO ADVANCE THEIR TURN ONLY DURING THEIR TURN
 DELETE THE GAME SESSION WHEN THEY WIN OR LOSE
 PAUSE A GAME SESSION DURING THEIR TURN (LEAVE THE PAGE, STATE OF GAME REMAINS)
 
-##On the /user page,
+## On the /user page,
 	The user should be able to:
 
 CHANGE THEIR USERNAME
@@ -32,13 +32,13 @@ DELETE THEIR ACCOUNT?
 
 the default deck is immutable but available to all players.
 
-##On the /signup page,
+## On the /signup page,
 
 	The user should be able to:
 
 CREATE AN ACCOUNT
 
-##On the /login page,
+## On the /login page,
 
 	The user should be able to:
 
