@@ -1,4 +1,4 @@
-##On the /home page, 
+## On the /home page, 
 
 The user should be able to:
 
