@@ -40,12 +40,14 @@ The home page is variable, having different renders for when a user is logged ou
 ![image](https://user-images.githubusercontent.com/97640520/218577241-8a3b558e-83ea-4038-8524-a2fd1add1912.png)
 (This is the profile page)
 
-The profile page is where the stuff that you show off to other players is managed. You can see your winning and losing statistics as well as manage which deck is to be used in game (that's also pending). That's really it.
+The profile page is where the stuff that you show off to other players is managed. You can see your winning and losing statistics as well as manage which deck is to be used in game.
 
-Also some of the image links I used ended up being bad links, but that can be fixed at a later date. Kind of low priority.
+![image](https://user-images.githubusercontent.com/97640520/224870502-821a3265-8f93-479f-a011-37b3a598dd52.png)
 
+The game page is where you play CARD GAMES. Right now, it only plays War. Single player. Eventually, it will likely play OTHER card games. But that takes time and a lot of effort. 
 
-...So far, there's not really anything else. 
+Also, there's a help page. It's pretty self explanatory and doesn't actually do anything particularly impressive. It just provides helpful instructions.
+
 
 ## Sample Code
 
@@ -53,12 +55,10 @@ Sorry, this is going to wait until there's actual interesting code to show off. 
 
 ## My journey
 
-Listen, I wanna impress by going above and beyond but god a tad bogged down during the first month of work. Now that I have a stable work flow, I foresee the second month going much smoother and rocketing ahead to something truly cool. Or at least, kind of impressive to have built from scratch.
+Listen, I wanna impress by going above and beyond but got a tad bogged down during the first two months of work. Now that I have a functional game, I foresee the third month going much smoother and rocketing ahead to something truly cool. Or at least, kind of impressive to have built from scratch.
 
 ## Future updates (in order)
 
-- Implement Deck Selection
-- Implement a 1P game of War that can be played against a computer
 - Implement animations
 - Implement Multiplayer functionality
 - Implement Leaderboards
