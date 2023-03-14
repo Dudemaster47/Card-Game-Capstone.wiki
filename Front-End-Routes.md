@@ -17,4 +17,4 @@ User can access another user's profile and see their stats. They can manage thei
 User can search for games to join (currently unimplemented; will be utilized for multiplayer)
 
 ## /games/:gameId
-User can play a card game (currently unimplemented; this is the next step.)
+User can play a card game! IT WORKS NOW. YOU CAN PLAY WAR.
