@@ -51,8 +51,13 @@ Also, there's a help page. It's pretty self explanatory and doesn't actually do 
 
 ## Sample Code
 
-Sorry, this is going to wait until there's actual interesting code to show off. Like a functional game.
+![image](https://user-images.githubusercontent.com/97640520/224870966-9317236e-764f-48d1-a9c1-eb310ead26c4.png)
+BEHOLD: SPAGHETTI
 
+this is but one of the 20 or so intertwined helper functions working behind the scenes to play the game of war. It is _surprisingly complex_ despite being an incredibly simple game. If you look to the right, you'll notice that there are around 500 lines of spaghetti code making this thing work. Seriously.
+
+Debugging it was a nightmare.
+  
 ## My journey
 
 Listen, I wanna impress by going above and beyond but got a tad bogged down during the first two months of work. Now that I have a functional game, I foresee the third month going much smoother and rocketing ahead to something truly cool. Or at least, kind of impressive to have built from scratch.
